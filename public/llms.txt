@@ -1,0 +1,12 @@
+# Safe QR Scanner
+
+> Escanea un QR con la cámara o una imagen y comprueba en VirusTotal si su enlace es phishing o malware. Gratis, sin registro y con las imágenes en tu navegador.
+
+## Pages
+- [Safe QR Scanner: escáner de códigos QR contra phishing](https://secure-qr-scanner.vercel.app/): Escanea un QR con la cámara o una imagen y comprueba en VirusTotal si su enlace es phishing o malware. Gratis, sin registro y con las imágenes en tu navegador.
+
+## About
+- [Marabunta Labs](https://marabunta-labs.vercel.app/): the lab that builds Safe QR Scanner and other free tools.
+
+## Optional
+- [Política de privacidad y cookies](https://secure-qr-scanner.vercel.app/privacidad): Qué datos trata Safe QR Scanner: qué enlaces se envían a VirusTotal, qué se queda en tu navegador, cómo se usa la cámara y cómo gestionar la analítica.
