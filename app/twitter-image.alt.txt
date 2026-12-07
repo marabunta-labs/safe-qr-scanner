@@ -1,0 +1,1 @@
+Safe QR Scanner: comprueba si un código QR esconde phishing o malware

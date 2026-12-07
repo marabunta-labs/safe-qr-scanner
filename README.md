@@ -17,6 +17,9 @@
 * **🔒 Privacy First:** Images are processed 100% locally in your browser. We never upload your photos to any server.
 * **🌐 Bilingual:** Seamlessly switch between English and Spanish.
 
+## 📈 Analytics
+Optional Google Analytics 4 runs only after the visitor accepts the cookie banner. Set `NEXT_PUBLIC_GA_ID` (e.g. in Vercel); without it no banner or analytics is rendered.
+
 ## 🛠️ Tech Stack
 
 * **Frontend:** Next.js (App Router), React, Tailwind CSS, TypeScript
