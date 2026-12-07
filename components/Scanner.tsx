@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Html5Qrcode } from "html5-qrcode";
 import QrScanner from "qr-scanner";
+import CookieSettingsButton from "./CookieSettingsButton";
 
 const translations = {
   es: {
@@ -43,6 +44,8 @@ const translations = {
     cryptoTitle: "💰 Billetera Cripto",
     copyBtn: "Copiar",
     copiedBtn: "¡Copiado!",
+    privacyLink: "Privacidad y cookies",
+    manageCookies: "Gestionar cookies",
   },
   en: {
     title: "Safe QR Scanner",
@@ -82,6 +85,8 @@ const translations = {
     cryptoTitle: "💰 Crypto Wallet",
     copyBtn: "Copy",
     copiedBtn: "Copied!",
+    privacyLink: "Privacy and cookies",
+    manageCookies: "Manage cookies",
   }
 };
 
@@ -119,7 +124,7 @@ const generateSafeId = () => {
     : Math.random().toString(36).substring(2, 15);
 };
 
-export default function Home() {
+export default function Scanner({ children }: { children?: React.ReactNode }) {
   const [isScanning, setIsScanning] = useState(false);
   const [lang, setLang] = useState<Lang>("es");
   const [theme, setTheme] = useState<Theme>("light");
@@ -702,9 +707,14 @@ export default function Home() {
 
       </div>
 
+      {children}
+
       {}
       <footer className="mt-12 mb-6 text-slate-500 dark:text-slate-400 text-sm text-center">
         {t.footerAlert} • {new Date().getFullYear()} <span className="hidden sm:inline">•</span><br className="sm:hidden" /> By <a href="https://marabunta-labs.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600 dark:text-blue-400 dark:hover:text-blue-300 transition-colors font-semibold ml-1">Marabunta Labs</a>
+        <br />
+        <a href="/privacidad" className="underline hover:text-blue-500 dark:hover:text-blue-400 transition-colors">{t.privacyLink}</a>
+        <CookieSettingsButton className="underline ml-3 hover:text-blue-500 dark:hover:text-blue-400 transition-colors">{t.manageCookies}</CookieSettingsButton>
       </footer>
     </main>
   );
