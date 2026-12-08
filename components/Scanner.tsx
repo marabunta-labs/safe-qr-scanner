@@ -46,6 +46,8 @@ const translations = {
     copiedBtn: "¡Copiado!",
     privacyLink: "Privacidad y cookies",
     manageCookies: "Gestionar cookies",
+    kofiText: "☕ Invítame a un café",
+    kofiLabel: "Apoya este proyecto con una propina en Ko-fi",
   },
   en: {
     title: "Safe QR Scanner",
@@ -87,6 +89,8 @@ const translations = {
     copiedBtn: "Copied!",
     privacyLink: "Privacy and cookies",
     manageCookies: "Manage cookies",
+    kofiText: "☕ Buy me a coffee",
+    kofiLabel: "Support this project with a tip on Ko-fi",
   }
 };
 
@@ -715,6 +719,20 @@ export default function Scanner({ children }: { children?: React.ReactNode }) {
         <br />
         <a href="/privacidad" className="underline hover:text-blue-500 dark:hover:text-blue-400 transition-colors">{t.privacyLink}</a>
         <CookieSettingsButton className="underline ml-3 hover:text-blue-500 dark:hover:text-blue-400 transition-colors">{t.manageCookies}</CookieSettingsButton>
+        <br />
+        <a
+          href="https://ko-fi.com/marabunta"
+          target="_blank"
+          rel="noopener noreferrer"
+          title={t.kofiLabel}
+          aria-label={t.kofiLabel}
+          onClick={() => {
+            if (typeof window.gtag === "function") window.gtag("event", "kofi_click", { project: "safe-qr-scanner", link_url: "https://ko-fi.com/marabunta" });
+          }}
+          className="inline-block mt-2 underline hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+        >
+          {t.kofiText}
+        </a>
       </footer>
     </main>
   );
